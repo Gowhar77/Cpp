@@ -35,6 +35,7 @@ do
     default:
         cout<<"Invalid operation symbol"<<endl;
         break;
+        
     }
 cout<<" "<<endl;
 } while (true);
