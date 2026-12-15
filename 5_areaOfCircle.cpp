@@ -11,6 +11,7 @@ int main() {
     cin>>r;
     area = pi * r * r;
     cout<<"Area of the circle is "<<" "<<area<<endl;
+    
 
 
     return 0;
