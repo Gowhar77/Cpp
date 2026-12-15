@@ -15,6 +15,7 @@ int main() {
     with_gst = total + (total / 100) * 18;
     cout<<"Total bill without GST"<<" "<<total<<endl;
     cout<<"total bill with GST is "<<" "<<with_gst<<endl;
+    
 
 
     
