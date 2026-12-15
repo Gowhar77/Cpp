@@ -9,6 +9,7 @@ int main() {
     area = side * side;
     cout<<"Area of square is = "<< area<< endl;
     return 0;
+    
 
     
 }
