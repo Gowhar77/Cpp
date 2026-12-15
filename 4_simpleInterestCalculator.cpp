@@ -17,6 +17,7 @@ int main() {
         cin>>time;
         si = (p*rate*time) / 100;
         cout<<"Simple interse is "<<" "<<si<<endl;
+        
     
 
     }
